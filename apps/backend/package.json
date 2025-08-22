@@ -1,0 +1,28 @@
+{
+  "name": "@amcs/yggdrasil-server",
+  "version": "0.2508.22-dev",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx ./src/index.ts"
+  },
+  "keywords": [
+    "minecraft",
+    "yggdrasil"
+  ],
+  "author": "Arathi",
+  "license": "MIT",
+  "packageManager": "pnpm@10.14.0",
+  "dependencies": {
+    "@amcs/yggdrasil-core": "workspace:*",
+    "@fastify/jwt": "catalog:",
+    "fastify": "catalog:",
+    "uuid": "catalog:"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "catalog:",
+    "@types/node": "catalog:",
+    "tsx": "catalog:",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "@amcs/yggdrasil-projects",
+  "version": "0.0.0-dev+2508.5",
+  "author": "Arathi",
+  "packageManager": "pnpm@10.14.0",
+  "devDependencies": {
+    "@biomejs/biome": "^2.1.3"
+  }
+}

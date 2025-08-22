@@ -1,0 +1,19 @@
+packages:
+  - apps/*
+  - packages/*
+
+catalog:
+  '@fastify/jwt': ^9
+  '@rsbuild/core': ^1.4
+  '@rslib/core': ^0.12.2
+  '@tsconfig/node22': ^22
+  '@types/node': ^22.17.2
+  '@types/react': ^18
+  '@types/react-dom': ^18
+  fastify: ^5
+  react: ^18
+  react-dom: ^18
+  tsx: ^4
+  typescript: ^5.9.2
+  uuid: ^11
+  vitest: ^3.2.4
