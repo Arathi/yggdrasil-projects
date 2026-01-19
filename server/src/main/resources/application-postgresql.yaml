@@ -1,0 +1,9 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://127.0.0.1:5432/yggdrasil
+    driverClassName: org.postgresql.Driver
+    username: yggdrasil
+    password: iAmben727&@&
+
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect

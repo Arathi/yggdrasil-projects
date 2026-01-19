@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    url: jdbc:sqlite:C:/Temp/yggdrasil.sqlite
+    driverClassName: org.sqlite.JDBC
+
+  jpa:
+    database-platform: org.hibernate.community.dialect.SQLiteDialect

@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:yggdrasil
+    username: sa
+    password: a0da8ba21d95f4761dc7892fc76b9f8cf416c4ba
+    driverClassName: org.h2.Driver
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+
+  h2:
+    console:
+      enabled: true

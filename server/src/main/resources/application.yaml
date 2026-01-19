@@ -1,0 +1,47 @@
+spring:
+  profiles:
+    active:
+      - prod
+      - dev
+      - test
+
+  application:
+    name: Avalon Yggdrasil Server
+
+  jpa:
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+
+server:
+  # AYS = 1 00000 11000 10010 = 33554
+  port: 33554
+
+# knife4j:
+#   enable: true
+#   setting:
+#     enable-swagger-models: false
+
+yggdrasil:
+  metadata:
+    homepage: https://yggdrasil.localtest.me
+    register: https://yggdrasil.localtest.me/auth/register
+    features:
+      non_email_login: false
+      legacy_skin_api: false
+      no_mojang_namespace: false
+      enable_mojang_anti_features: false
+      enable_profile_key: false
+      username_check: false
+    skin-domains: []
+
+  auth-server:
+    jwt:
+      algorithm: ${JWT_ALGORITHM:HS256}
+      secret: ${JWT_SECRET:0123456789abcdef0123456789abcdef}
+      audience: ${JWT_AUDIENCE:Minecraft}
+      issuer: ${JWT_ISSUER:Avalon Yggdrasil AuthServer}
+      expires-in: ${JWT_EXPIRES_IN:259200}
+
+    bcrypt:
+      strength: ${BCRYPT_STRENGTH:4}
